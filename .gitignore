@@ -1,0 +1,24 @@
+# Avhengigheter
+node_modules/
+
+# Logger
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bygg og test
+dist/
+build/
+coverage/
+
+# Hemmeligheter og lokale innstillinger
+.env
+.env.*
+*.pem
+*.key
+
+# Editor og OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
